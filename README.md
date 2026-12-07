@@ -57,6 +57,8 @@ npm run test:qr
 
 Run both commands after changing `qrDestination`. The generator writes direct, high-error-correction QR artwork with a four-module quiet zone.
 
+For printing on paper, use [DODO-PROD-QR-PRINT.png](DODO-PROD-QR-PRINT.png) in the project root. Keep the white border intact and scan a proof once the production URL is live.
+
 | File | Use |
 | --- | --- |
 | [dodo-qr.svg](public/qr/dodo-qr.svg) | Black vector code on a transparent background. Place on a plain white field. |
@@ -102,6 +104,6 @@ Enable **Web Analytics** in the Vercel project, set `NEXT_PUBLIC_VERCEL_ANALYTIC
 
 ## Verification
 
-The production build passed lint and TypeScript checks. Chromium and WebKit each passed 17 Playwright checks. All eight portrait and desktop sizes fit within one viewport, and the short landscape layout remained scrollable. The five QR-bearing files independently decoded to `https://qr.dodo-prod.com`.
+The production build passed lint and TypeScript checks. Chromium and WebKit each passed 17 Playwright checks. All eight portrait and desktop sizes fit within one viewport, and the short landscape layout remained scrollable. All six QR-bearing files independently decoded to `https://qr.dodo-prod.com`.
 
 Local Lighthouse 13.7 scores for performance, accessibility, best practices, and SEO were **99 / 100 / 100 / 100** on mobile and **100 / 100 / 100 / 100** on desktop.

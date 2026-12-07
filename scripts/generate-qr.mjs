@@ -3,6 +3,7 @@ import QRCode from "qrcode";
 
 const brand = JSON.parse(await readFile(new URL("../config/brand.json", import.meta.url), "utf8"));
 const output = new URL("../public/qr/", import.meta.url);
+const printImage = new URL("../DODO-PROD-QR-PRINT.png", import.meta.url);
 const quietZone = 4;
 const correction = "H";
 const destination = new URL(brand.qrDestination);
@@ -69,7 +70,10 @@ await Promise.all([
     margin: quietZone,
     errorCorrectionLevel: correction,
     color: { dark: "#000000", light: "#FFFFFF" },
-  }).then((buffer) => writeFile(new URL("dodo-qr-2048.png", output), buffer)),
+  }).then((buffer) => Promise.all([
+    writeFile(new URL("dodo-qr-2048.png", output), buffer),
+    writeFile(printImage, buffer),
+  ])),
 ]);
 
-console.log(`Generated QR files and the 85 × 55 mm card for ${brand.qrDestination} in public/qr/.`);
+console.log(`Generated QR files for ${brand.qrDestination} in public/qr/ and DODO-PROD-QR-PRINT.png.`);

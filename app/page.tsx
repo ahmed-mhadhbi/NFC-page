@@ -21,7 +21,7 @@ export default function Home() {
       <header className="masthead flex items-center justify-between">
         <div className="wordmark flex items-center">
           {brand.logoPath ? (
-            <Image src={brand.logoPath} width={160} height={36} alt={brand.name} className="official-logo" unoptimized />
+            <Image src={brand.logoPath} width={360} height={159} alt={brand.name} className="official-logo" unoptimized />
           ) : (
             <>
               <span className="wordmark-mark" aria-hidden="true"><Aperture size={21} strokeWidth={1.8} /></span>

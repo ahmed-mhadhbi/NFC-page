@@ -74,6 +74,11 @@ test("allows natural scrolling in short landscape", async ({ page }) => {
 
 test("links, metadata, and the social preview use the configured values", async ({ page, request }) => {
   await load(page);
+  if (brand.logoPath) {
+    const logo = page.getByRole("img", { name: brand.name, exact: true });
+    await expect(logo).toHaveAttribute("src", brand.logoPath);
+    await expect.poll(() => logo.evaluate((image: HTMLImageElement) => image.complete && image.naturalWidth)).toBeGreaterThan(0);
+  }
   await expect(page).toHaveTitle(`${brand.name} — Creative Production Studio`);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", brand.qrDestination);
   await expect(page.locator('meta[property="og:image"]')).toHaveAttribute("content", new URL(brand.media.socialImagePath, brand.qrDestination).href);

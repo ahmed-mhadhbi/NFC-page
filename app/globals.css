@@ -66,7 +66,13 @@ button { cursor: pointer; }
 }
 
 .wordmark-mark svg { width: 63%; height: auto; }
-.official-logo { width: auto; height: auto; max-height: 34px; max-width: min(42vw, 160px); object-fit: contain; }
+.official-logo {
+  width: auto;
+  height: clamp(26px, 7vw, 44px);
+  max-width: min(42vw, 160px);
+  object-fit: contain;
+  object-position: left center;
+}
 
 .label {
   font-family: var(--font-label), monospace;
