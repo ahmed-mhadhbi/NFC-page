@@ -1,0 +1,34 @@
+{
+  "name": "DODO PROD",
+  "logoPath": null,
+  "studio": "Creative production studio",
+  "eyebrow": "Imagination in motion",
+  "headline": {
+    "first": "We don’t just create.",
+    "second": "We make you",
+    "emphasis": "unforgettable."
+  },
+  "description": "Creative production. Visual storytelling. Digital experiences.",
+  "metaDescription": "Discover DODO PROD. Creative production, visual storytelling and digital experiences designed to make brands unforgettable.",
+  "website": "https://dodo-prod.com",
+  "instagram": "https://www.instagram.com/production.dodo/",
+  "youtube": "https://www.youtube.com/@dodo_design_",
+  "phone": "+21658147223",
+  "phoneDisplay": "+216 58 147 223",
+  "email": "contact@dodo-prod.com",
+  "qrDestination": "https://qr.dodo-prod.com",
+  "media": {
+    "title": "The Dodo Experience",
+    "videoPath": null,
+    "posterPath": "/media/studio-loop.webp",
+    "socialImagePath": "/media/social-preview.jpg"
+  },
+  "footer": "Good things start with a conversation.",
+  "theme": {
+    "background": "#08080A",
+    "foreground": "#F5F5F5",
+    "muted": "#A2A2A4",
+    "accent": "#D0FA50",
+    "surface": "#141416"
+  }
+}
